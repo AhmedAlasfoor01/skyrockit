@@ -32,6 +32,10 @@ const userSchema = new mongoose.Schema({
   },
   applications: [applicationSchema]
 });
+// models/user.js
+
+
+
 
 const User = mongoose.model('User', userSchema);
 

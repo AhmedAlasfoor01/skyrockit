@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><%= apllication .title></title>
+</head>
+<body>
+   <%- include('../partials/_navbar.ejs)'%>
+   <h1>if (applications.note){%>
+    <p>Notes: <%= applications.notes%></p>
+    <a href="<%= applications.postinglink%> ">View job posting 
+    <%}%>
+    <p>Current Status: <%= application.status%></p>
+    <form action="/users/<%=users_.id%>/applications/<%=applications%>?_method=DELETE" method="post"></form>
+    <button type="submit" >Delete this application</button>
+</body>
+</html>
